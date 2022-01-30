@@ -1,1 +1,1 @@
-Welcome to the Minecraft-Breath-Of-The-Wild-Mod wiki!
+欢迎游玩旷野之息mod
